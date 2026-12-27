@@ -85,11 +85,21 @@ I enjoy solving production challenges, analysing complex data, building backend 
 |---|---|---|
 | ![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mugdha-Hazra&theme=github_dark) | ![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Mugdha-Hazra&theme=github_dark) | ![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Mugdha-Hazra&theme=github_dark&timeZone=Asia/Kolkata) |
 
-## Achievements &amp; Badges
+<!-- ## Achievements &amp; Badges
 
 <a href="https://github.com/ryo-ma/github-profile-trophy">
   <img src="https://github-profile-trophy.vercel.app/?username=Mugdha-Hazra&column=8&theme=gruvbox&no-frame=true" alt="GitHub Trophies" />
-</a>
+</a> -->
+
+
+## Achievements & Badges
+
+<p align="center">
+  <a href="https://github.com/Mugdha-Hazra">
+    <img src="https://gitshine.com/trophy?username=Mugdha-Hazra&column=8&theme=gruvbox&no-frame=true" alt="GitHub Trophies" />
+  </a>
+</p>
+
 
 ## Swag &amp; Hackathon Goodies
 [![@mugdha's Holopin board](https://holopin.me/mugdha)](https://holopin.io/@mugdha)
