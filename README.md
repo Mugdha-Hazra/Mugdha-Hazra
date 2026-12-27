@@ -11,7 +11,7 @@
   🧋 Mugdha Hazra — Software Developer &amp; Open Source Contributor 🚀
 </h3>
 
-I am an Application Support Analyst in SAP DevOps team at SLB (Schlumberger), holding an MBA in Data Science  and a B.Tech in Computer Science Engineering from KIIT University. I enjoy developing cool stuffs, android engineering, data structures, data-driven tooling, and open-source collaboration.
+I am an Application Support Analyst on the SAP DevOps team at SLB (Schlumberger), holding an MBA in Data Science and a B.Tech in Computer Science Engineering from KIIT University. I enjoy building Android apps, AI-assisted developer tools, data-driven workflows, and open-source projects.
 
 ## About Me
 
@@ -26,7 +26,13 @@ I am an Application Support Analyst in SAP DevOps team at SLB (Schlumberger), ho
 - **DocInsights** — AI-powered internal documentation search built with FastAPI (SLB Mobility SIG Hackathon 2025 winner).
 - **PixelPilot** — AI tool converting Figma designs to Angular and .NET Core code (Pitchfest 2025 finalist).
 - **NeuralTrade** — Stock market prediction app using XGBoost, CatBoost, LightGBM, Streamlit, and Plotly.
+- **[Stock-Market-Prediction-ML](https://github.com/Mugdha-Hazra/Stock-Market-Prediction-ML)** — Jupyter Notebook machine-learning repo for stock market forecasting.
 - **Android Notepad** — Multi-user CRUD app backed by RoomDB and Kotlin Coroutines.
+
+## DSA &amp; Coding Archives
+
+- **[180-Questions-Striver-SDE-sheet-in-CPP](https://github.com/Mugdha-Hazra/180-Questions-Striver-SDE-sheet-in-CPP)** (C++, 256 stars · 79 forks) — Structured DSA sheet for building core problem-solving foundations before competitive programming.
+- **[PrepBytes-questions](https://github.com/Mugdha-Hazra/PrepBytes-questions)** (C++, 65 stars · 38 forks) — Curated coding practice solutions for beginners building fundamentals.
 
 ## Tech Stack
 
@@ -50,20 +56,16 @@ I am an Application Support Analyst in SAP DevOps team at SLB (Schlumberger), ho
 |---|---|---|
 | ![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mugdha-Hazra&theme=github_dark) | ![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Mugdha-Hazra&theme=github_dark) | ![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Mugdha-Hazra&theme=github_dark&timeZone=Asia/Kolkata) |
 
-
-
 ## Achievements &amp; Badges
 
 <a href="https://github.com/ryo-ma/github-profile-trophy">
   <img src="https://github-profile-trophy.vercel.app/?username=Mugdha-Hazra&column=8&theme=gruvbox&no-frame=true" alt="GitHub Trophies" />
 </a>
 
-## Swag & Hackathon Goodies
+## Swag &amp; Hackathon Goodies
 
 <p align="center">
-  <img src="./assets/mygoodies.jpg" alt="Goodies collage from hackathons, Hacktoberfest, Google Cloud, PrepBytes, and GeeksforGeeks" width="85%" />
-   <img width="991" height="875" alt="image" src="https://github.com/user-attachments/assets/39c4b024-a9b7-4737-bef0-05f003e08041" />
-
+  <img src="https://github.com/user-attachments/assets/39c4b024-a9b7-4737-bef0-05f003e08041" alt="Goodies collage from hackathons, Hacktoberfest, Google Cloud, PrepBytes, and GeeksforGeeks" width="85%" />
 </p>
 
 [![@mugdha's Holopin board](https://holopin.me/mugdha)](https://holopin.io/@mugdha)
@@ -81,7 +83,7 @@ I am an Application Support Analyst in SAP DevOps team at SLB (Schlumberger), ho
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@mugdha2hazra)
 
 <details>
-  <summary>🐄 Sign-off &amp; Dino-the handmade Goru crafted with love</summary>
+  <summary>🐄 Sign-off &amp; Dino — the handmade Goru crafted with love</summary>
   <br />
   <img align="right" alt="Dino GIF" src="https://raw.githubusercontent.com/ayushsoni1010/ayushsoni1010/main/dino.gif" width="48%" />
   <pre>
