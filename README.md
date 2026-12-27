@@ -92,9 +92,9 @@ I enjoy solving production challenges, analysing complex data, building backend 
 </a>
 
 ## Swag &amp; Hackathon Goodies
-
+[![@mugdha's Holopin board](https://holopin.me/mugdha)](https://holopin.io/@mugdha)
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/39c4b024-a9b7-4737-bef0-05f003e08041" alt="Goodies collage from hackathons, Hacktoberfest, Google Cloud, PrepBytes, and GeeksforGeeks" width="85%" />
+  <img src="https://github.com/user-attachments/assets/39c4b024-a9b7-4737-bef0-05f003e08041" alt="Goodies collage from hackathons, Hacktoberfest, Google Cloud, PrepBytes, and GeeksforGeeks" width="50%" />
 </p>
 
 ## Latest Writing
