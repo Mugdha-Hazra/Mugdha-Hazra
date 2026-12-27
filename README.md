@@ -33,6 +33,32 @@ I enjoy solving production challenges, analysing complex data, building backend 
 - 😄 **Pronouns:** she/her
 - ⚡ **Fun fact:** Purple Day is March 26, and Dominica is the only national flag featuring purple.
 
+## Profile Summary &amp; Stats
+
+| Profile Details | Stats |
+|---|---|
+| ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mugdha-Hazra&theme=github_dark) | ![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Mugdha-Hazra&theme=github_dark) |
+
+| Languages by Repo | Commit Languages | Productive Time |
+|---|---|---|
+| ![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mugdha-Hazra&theme=github_dark) | ![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Mugdha-Hazra&theme=github_dark) | ![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Mugdha-Hazra&theme=github_dark&timeZone=Asia/Kolkata) |
+
+<!-- ## Achievements &amp; Badges
+
+<a href="https://github.com/ryo-ma/github-profile-trophy">
+  <img src="https://github-profile-trophy.vercel.app/?username=Mugdha-Hazra&column=8&theme=gruvbox&no-frame=true" alt="GitHub Trophies" />
+</a> -->
+
+
+## Achievements & Badges
+
+<p align="center">
+  <a href="https://github.com/Mugdha-Hazra">
+    <img src="https://gitshine.com/trophy?username=Mugdha-Hazra&column=8&theme=gruvbox&no-frame=true" alt="GitHub Trophies" />
+  </a>
+</p>
+
+
 ## Featured Projects
 
 ### 🗄️ Backend, Database &amp; Data Engineering
@@ -73,9 +99,9 @@ I enjoy solving production challenges, analysing complex data, building backend 
 
 [![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Mugdha-Hazra&theme=tokyo-night&hide_border=true)](https://github.com/ashutosh0710/github-readme-activity-graph)
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=Mugdha-Hazra&theme=dark&hide_border=true)](https://git.io/streak-stats)
+<!-- [![GitHub Streak](https://streak-stats.demolab.com/?user=Mugdha-Hazra&theme=dark&hide_border=true)](https://git.io/streak-stats) -->
 
-## Profile Summary &amp; Stats
+<!-- ## Profile Summary &amp; Stats
 
 | Profile Details | Stats |
 |---|---|
@@ -92,13 +118,13 @@ I enjoy solving production challenges, analysing complex data, building backend 
 </a> -->
 
 
-## Achievements & Badges
+<!-- ## Achievements & Badges
 
 <p align="center">
   <a href="https://github.com/Mugdha-Hazra">
     <img src="https://gitshine.com/trophy?username=Mugdha-Hazra&column=8&theme=gruvbox&no-frame=true" alt="GitHub Trophies" />
   </a>
-</p>
+</p> --> -->
 
 
 ## Swag &amp; Hackathon Goodies
