@@ -11,38 +11,67 @@
   🧋 Mugdha Hazra — Software Developer &amp; Open Source Contributor 🚀
 </h3>
 
-I am an Application Support Analyst on the SAP DevOps team at SLB (Schlumberger), holding an MBA in Data Science and a B.Tech in Computer Science Engineering from KIIT University. I enjoy building Android apps, AI-assisted developer tools, data-driven workflows, and open-source projects.
+<p align="center">
+  <b>Application Support | Database Engineering | Backend Development | AI &amp; Data Engineering</b>
+</p>
+
+I'm an Application Support Analyst on the SAP DevOps team at **SLB (Schlumberger)**, with 3+ years of experience supporting enterprise applications and working with SAP HR/HCM, Oracle SQL, MS SQL Server, Python automation and Linux/Unix environments.
+
+I hold an MBA in Data Science and a B.Tech in Computer Science Engineering from KIIT University.
+
+I enjoy solving production challenges, analysing complex data, building backend applications, exploring distributed systems and creating AI-assisted tools that solve practical problems.
 
 ## About Me
 
 - 💻 **Core languages:** C, C++, Kotlin, Java, Python, SQL, Bash
-- 🔭 **Building:** Android apps, AI-assisted developer tools, and forecasting workflows
+- 🗄️ **Database expertise:** Oracle 19c, MS SQL Server, MySQL, SQL optimisation, data validation and reconciliation
+- ⚙️ **Backend &amp; automation:** Spring Boot, FastAPI, REST APIs, Python automation
+- 🔭 **Building:** Database-focused applications, AI-assisted developer tools and data-driven workflows
+- ☁️ **Enterprise &amp; DevOps:** SAP HR/HCM, Azure VMs, Linux/Unix, Git, GitHub, GitLab, CI/CD
+- 🤖 **AI &amp; Data Science:** Machine Learning, RAG, FAISS, Pandas, Scikit-learn
 - 🌱 **Mentorship &amp; community:** Mentored 250+ students in Android development via The Uplift Project
 - 😄 **Pronouns:** she/her
 - ⚡ **Fun fact:** Purple Day is March 26, and Dominica is the only national flag featuring purple.
 
 ## Featured Projects
 
+### 🗄️ Backend, Database &amp; Data Engineering
+
+- [**Beneficiary File Analysis**](https://github.com/Mugdha-Hazra/Beneficiary_File_Analysis) — Python-based audit and data-quality application featuring CSV/Excel processing, duplicate detection, registration-number validation, KYC identification, data-cleaning suggestions, Excel reporting and a local RAG-powered assistant.
+- [**URL Shortener**](https://github.com/Mugdha-Hazra/Url-shortner) — Backend application featuring URL shortening, redirection, user registration, JWT-based authentication, user-specific URL management and click analytics.
+- [**Distributed DB Monitoring**](https://github.com/Mugdha-Hazra/distributed-db-monitoring) — Containerised database monitoring environment integrating PostgreSQL, Redis, Prometheus, Grafana and database exporters using Docker Compose.
+- [**Enterprise Document Intelligence**](https://github.com/Mugdha-Hazra/enterprise-doc-intel) — Document intelligence project exploring PDF extraction, text chunking, embeddings, FAISS vector search and RAG architecture using FastAPI. *(Work in progress.)*
+
+### 🤖 AI &amp; Machine Learning
+
 - **DocInsights** — AI-powered internal documentation search built with FastAPI (SLB Mobility SIG Hackathon 2025 winner).
 - **PixelPilot** — AI tool converting Figma designs to Angular and .NET Core code (Pitchfest 2025 finalist).
-- **NeuralTrade** — Stock market prediction app using XGBoost, CatBoost, LightGBM, Streamlit, and Plotly.
-- **[Stock-Market-Prediction-ML](https://github.com/Mugdha-Hazra/Stock-Market-Prediction-ML)** — Jupyter Notebook machine-learning repo for stock market forecasting.
-- **Android Notepad** — Multi-user CRUD app backed by RoomDB and Kotlin Coroutines.
+- [**NeuralTrade – Stock Market Prediction**](https://github.com/Mugdha-Hazra/Stock-Market-Prediction-ML) — Stock-market forecasting application using historical financial data, feature engineering, technical indicators and machine-learning models including Random Forest, XGBoost, LightGBM and CatBoost, with a Streamlit interface.
+- [**Hotel Booking Cancellation Prediction**](https://github.com/Mugdha-Hazra/Hotel-Check-in-Abandonment-Forecasting-Model) — Machine-learning project involving data cleaning, exploratory data analysis, feature engineering, feature selection and classification model comparison.
+
+### 📱 Android &amp; Application Development
+
+- [**Android Notepad**](https://github.com/Mugdha-Hazra/Notepad-Application) — Kotlin Android application featuring Room database integration, note creation and updating, RecyclerView-based note management and swipe-to-delete functionality.
+- [**To-Do Application**](https://github.com/Mugdha-Hazra/To_Do) — Android task-management application using Room, LiveData and ViewModel, with priority-based sorting and search functionality.
 
 ## DSA &amp; Coding Archives
 
-- **[180-Questions-Striver-SDE-sheet-in-CPP](https://github.com/Mugdha-Hazra/180-Questions-Striver-SDE-sheet-in-CPP)** (C++, 256 stars · 79 forks) — Structured DSA sheet for building core problem-solving foundations before competitive programming.
-- **[PrepBytes-questions](https://github.com/Mugdha-Hazra/PrepBytes-questions)** (C++, 65 stars · 38 forks) — Curated coding practice solutions for beginners building fundamentals.
+- [**180-Questions-Striver-SDE-sheet-in-CPP**](https://github.com/Mugdha-Hazra/180-Questions-Striver-SDE-sheet-in-CPP) (C++) — Structured collection of DSA solutions covering arrays, strings, linked lists, trees, graphs and dynamic programming.
+- [**PrepBytes-questions**](https://github.com/Mugdha-Hazra/PrepBytes-questions) (C++) — Coding practice solutions covering problem-solving fundamentals, arrays, strings, recursion and data structures.
+- [**CodeChef Solutions**](https://github.com/Mugdha-Hazra/codechef) (C++ &amp; Python) — Competitive programming solutions and coding contest practice.
 
 ## Tech Stack
 
+- **Programming Languages:** C, C++, Java, Kotlin, Python, SQL, Bash
 - **Mobile &amp; UI:** Android, Kotlin, Java, Flutter, Dart, Figma, Zeplin
-- **Backend &amp; Data:** Python, SQL, FastAPI, Oracle 19c, MS SQL Server, MySQL, Firebase, Power BI, ETL
-- **Cloud, SAP &amp; DevOps:** SAP HR/HCM, Azure VMs, Linux/Unix, Git, GitHub, GitLab, CI/CD
+- **Backend &amp; APIs:** Python, Java, Spring Boot, FastAPI, REST APIs
+- **Databases &amp; Data:** Oracle 19c, MS SQL Server, MySQL, PostgreSQL, Redis, ETL, Data Validation, Power BI
+- **AI &amp; Machine Learning:** Pandas, NumPy, Scikit-learn, Random Forest, XGBoost, LightGBM, CatBoost, RAG, FAISS
+- **Cloud, SAP &amp; DevOps:** SAP HR/HCM, Azure VMs, Linux/Unix, Docker, Prometheus, Grafana, Git, GitHub, GitLab, CI/CD
 
 ## Contribution Graph &amp; Streak
 
-[![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Mugdha-Hazra&theme=tokyo-night&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Mugdha-Hazra&theme=tokyo-night&hide_border=true)](https://github.com/ashutosh0710/github-readme-activity-graph)
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=Mugdha-Hazra&theme=dark&hide_border=true)](https://git.io/streak-stats)
 
@@ -67,8 +96,6 @@ I am an Application Support Analyst on the SAP DevOps team at SLB (Schlumberger)
 <p align="center">
   <img src="https://github.com/user-attachments/assets/39c4b024-a9b7-4737-bef0-05f003e08041" alt="Goodies collage from hackathons, Hacktoberfest, Google Cloud, PrepBytes, and GeeksforGeeks" width="85%" />
 </p>
-
-[![@mugdha's Holopin board](https://holopin.me/mugdha)](https://holopin.io/@mugdha)
 
 ## Latest Writing
 
