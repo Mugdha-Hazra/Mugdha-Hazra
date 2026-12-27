@@ -8,7 +8,7 @@
 <h1 align="center">Welcome to My Universe!</h1>
 
 <h3 align="center">
-  🧋 Mugdha Hazra — Software Developer &amp; Open Source Contributor 🚀
+  🧋 Mugdha Hazra — Software Mindset &amp; Open Source Contributor 🚀
 </h3>
 
 <p align="center">
@@ -32,6 +32,23 @@ I enjoy solving production challenges, analysing complex data, building backend 
 - 🌱 **Mentorship &amp; community:** Mentored 250+ students in Android development via The Uplift Project
 - 😄 **Pronouns:** she/her
 - ⚡ **Fun fact:** Purple Day is March 26, and Dominica is the only national flag featuring purple.
+
+ <p align="center">
+   <a>
+<!-- <img align="center" height="150" width="150" src="https://media.tenor.com/images/7db4eaa3e47272c8e58ee018fc390b7d/tenor.gif" width="230"/> -->
+<!-- <img align="center" height="150" width="150" align='right' src="https://media.giphy.com/media/UHcOaIi6nuCwhoGRPz/giphy.gif" width="230"> -->
+ </a>
+ </p>
+ </p>
+<!--<h2 align='center'><i><a href="https://github.com/Mugdha-Hazra/github-readme-activity-graph">Activity Graph 📈</i></h2>
+<p align="center">
+<a href="https://github.com/Mugdha-Hazra/github-readme-activity-graph#gh-light-mode-only">
+ <img src="https://github-readme-activity-graph.cyclic.app/graph?username=Mugdha-Hazra&theme=react&area=true&hide_border=true#gh-light-mode-only" width="100%">
+</a> -->
+<a href="https://github.com/Mugdha-Hazra/github-readme-activity-graph#gh-dark-mode-only">
+ <img src="https://github-readme-activity-graph.cyclic.app/graph?username=Mugdha-Hazra&theme=dracula&area=true&hide_border=true#gh-dark-mode-only" width="100%">
+</a>
+</p>
 
 ## Profile Summary &amp; Stats
 
