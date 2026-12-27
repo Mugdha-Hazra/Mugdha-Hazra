@@ -12,7 +12,7 @@
 </h3>
 
 <p align="center">
-  <b>Application Support | Database Engineering | Backend Development | AI &amp; Data Engineering</b>
+  <b>Application Support Analyst building database and backend tools!</b>
 </p>
 
 I'm an Application Support Analyst on the SAP DevOps team at **SLB (Schlumberger)**, with 3+ years of experience supporting enterprise applications and working with SAP HR/HCM, Oracle SQL, MS SQL Server, Python automation and Linux/Unix environments.
