@@ -11,7 +11,7 @@
   🧋 Mugdha Hazra — Software Developer &amp; Open Source Contributor 🚀
 </h3>
 
-I am an Application Support Analyst SAP DevOps team at SLB (Schlumberger), holding an MBA in Data Science  and a B.Tech in Computer Science Engineering from KIIT University. I enjoy developing cool stuffs, android engineering, data structures, data-driven tooling, and open-source collaboration.
+I am an Application Support Analyst in SAP DevOps team at SLB (Schlumberger), holding an MBA in Data Science  and a B.Tech in Computer Science Engineering from KIIT University. I enjoy developing cool stuffs, android engineering, data structures, data-driven tooling, and open-source collaboration.
 
 ## About Me
 
