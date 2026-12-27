@@ -79,3 +79,19 @@ I am an Application Support Analyst in SAP DevOps team at SLB (Schlumberger), ho
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/mugdha2hazra/)
 [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://auth.geeksforgeeks.org/user/mugdha4455/practice)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@mugdha2hazra)
+
+<details>
+  <summary>🐄 Sign-off &amp; Dino-the handmade Goru crafted with love</summary>
+  <br />
+  <img align="right" alt="Dino GIF" src="https://raw.githubusercontent.com/ayushsoni1010/ayushsoni1010/main/dino.gif" width="48%" />
+  <pre>
+----------------------------------------
+# Byee Byee Have a nice day!!
+----------------------------------------
+    ~`\   ^__^
+       \  (oo)\_______
+^^^^      (__)\ 0   0 )\  *
+^^   ^^^^     ||--0-w | \/    ^^^^
+  ^^^^^^     _||    _||  ^^^^
+  </pre>
+</details>
